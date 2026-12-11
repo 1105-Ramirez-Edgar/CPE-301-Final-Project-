@@ -1,5 +1,5 @@
 # CPE-301-Final-Project-Ultrasonic Radar Detection System
-Group: Edgar Ramirez Aceves
+Group #27: Edgar Ramirez Aceves
 
 This project is an ultrasonic radar detection system, built using the Arduino mega 2560. The system highlights the HC-SR04 ultrasonic sensor and the SG90 servo motor, along with many other components. 
 
